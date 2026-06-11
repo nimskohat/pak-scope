@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pak Scope – Pakistan Affairs • Current Events • Insights</title>
+<meta name="description" content="Pak Scope – Credible News. Positive Stories. Real Pakistan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;500;600;700&family=Roboto+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --black:#080808; --dark:#111; --dark2:#161616; --card:#1c1c1c;
+  --border:#262626; --border2:#303030;
+  --muted:#777; --body:#bbb; --main:#efefef; --white:#fff;
+  --yellow:#f5c518; --yellow2:#d4a10a; --yellow-bg:rgba(245,197,24,.08);
+  --red:#e03c31; --green:#3aaa5c;
+  --radius:6px; --shadow:0 4px 24px rgba(0,0,0,.5);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--black);color:var(--main);font-family:'Inter',sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;}
+a{text-decoration:none;color:inherit;}
+img{display:block;max-width:100%;}
+button{cursor:pointer;font-family:'Inter',sans-serif;}
+
+/* ══ TICKER ══ */
+.ticker-wrap{background:var(--yellow);overflow:hidden;padding:5px 0;}
+.ticker-track{display:flex;white-space:nowrap;animation:tick 35s linear infinite;}
+.ticker-track span{font-family:'Roboto Condensed',sans-serif;font-size:12px;font-weight:700;color:var(--black);letter-spacing:.05em;padding:0 40px;}
+.ticker-track span::before{content:'● ';opacity:.5;}
+@keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ══ HEADER ══ */
+header{background:var(--dark);border-bottom:3px solid var(--yellow);position:sticky;top:0;z-index:900;}
+.hdr{max-width:1300px;margin:auto;padding:0 20px;height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.logo{display:flex;align-items:center;gap:12px;cursor:pointer;flex-shrink:0;}
+.logo-badge{width:46px;height:46px;background:var(--yellow);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:18px;font-weight:900;color:var(--black);letter-spacing:-.02em;flex-shrink:0;}
+.logo-text h1{font-family:'Playfair Display',serif;font-size:24px;font-weight:900;color:var(--white);line-height:1;letter-spacing:-.02em;}
+.logo-text p{font-size:8.5px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;margin-top:3px;}
+.nav-links{display:flex;align-items:center;gap:2px;}
+.nav-links a{padding:7px 12px;font-size:12px;font-weight:600;color:var(--body);font-family:'Roboto Condensed',sans-serif;letter-spacing:.05em;text-transform:uppercase;border-radius:4px;transition:all .18s;}
+.nav-links a:hover{color:var(--yellow);background:var(--yellow-bg);}
+.hdr-right{display:flex;align-items:center;gap:8px;}
+.btn-search{background:none;border:1px solid var(--border2);color:var(--muted);padding:7px 10px;border-radius:4px;font-size:13px;transition:all .18s;}
+.btn-search:hover{border-color:var(--yellow);color:var(--yellow);}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;padding:4px;}
+.hamburger span{width:22px;height:2px;background:var(--white);border-radius:2px;transition:.3s;display:block;}
+.hamburger.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px);}
+.hamburger.open span:nth-child(2){opacity:0;}
+.hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px);}
+
+/* ══ MOBILE NAV ══ */
+.mob-nav{display:none;flex-direction:column;background:var(--dark2);border-bottom:2px solid var(--border);position:fixed;top:68px;left:0;right:0;z-index:899;max-height:calc(100vh - 68px);overflow-y:auto;}
+.mob-nav.open{display:flex;}
+.mob-nav a{padding:13px 20px;font-size:13px;font-weight:600;color:var(--body);border-bottom:1px solid var(--border);font-family:'Roboto Condensed',sans-serif;letter-spacing:.05em;text-transform:uppercase;}
+.mob-nav a:hover{color:var(--yellow);background:var(--yellow-bg);}
+
+/* ══ HERO ══ */
+.hero-section{max-width:1300px;margin:32px auto 0;padding:0 20px;display:grid;grid-template-columns:1fr 320px;gap:20px;}
+.hero-main{position:relative;border-radius:var(--radius);overflow:hidden;cursor:pointer;background:var(--card);}
+.hero-main-img{width:100%;height:490px;object-fit:cover;transition:transform .5s ease;}
+.hero-main:hover .hero-main-img{transform:scale(1.03);}
+.hero-gradient{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.95) 0%,rgba(0,0,0,.4) 50%,rgba(0,0,0,.1) 100%);}
+.hero-content{position:absolute;bottom:0;left:0;right:0;padding:28px;}
+.h-badge{display:inline-block;background:var(--yellow);color:var(--black);font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:2px;font-family:'Roboto Condensed',sans-serif;margin-bottom:10px;}
+.hero-title{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--white);line-height:1.25;margin-bottom:10px;}
+.hero-meta{font-size:11px;color:rgba(255,255,255,.55);display:flex;gap:14px;flex-wrap:wrap;}
+.hero-side{display:flex;flex-direction:column;gap:12px;}
+.side-item{display:flex;gap:12px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;cursor:pointer;transition:all .2s;}
+.side-item:hover{border-color:var(--yellow);background:#222;}
+.side-item img{width:100px;height:80px;object-fit:cover;flex-shrink:0;}
+.side-item-body{padding:10px 12px;flex:1;min-width:0;}
+.side-cat{font-size:8.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--yellow);font-family:'Roboto Condensed',sans-serif;margin-bottom:3px;}
+.side-title{font-size:12.5px;font-weight:600;color:var(--main);line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
+.side-date{font-size:10px;color:var(--muted);margin-top:4px;}
+
+/* ══ CATEGORY PILLS ══ */
+.cats-wrap{max-width:1300px;margin:28px auto 0;padding:0 20px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;}
+.cat-lbl{font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;font-family:'Roboto Condensed',sans-serif;margin-right:4px;}
+.cat-pill{padding:6px 16px;border-radius:20px;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--border2);color:var(--body);cursor:pointer;transition:all .18s;font-family:'Roboto Condensed',sans-serif;background:none;}
+.cat-pill:hover,.cat-pill.active{background:var(--yellow);color:var(--black);border-color:var(--yellow);}
+
+/* ══ SECTION TITLE ══ */
+.sec-title-wrap{max-width:1300px;margin:36px auto 18px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;}
+.sec-title{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;color:var(--white);display:flex;align-items:center;gap:10px;}
+.sec-title::before{content:'';width:4px;height:20px;background:var(--yellow);border-radius:2px;display:block;flex-shrink:0;}
+.sec-more{font-size:11px;font-weight:700;color:var(--yellow);letter-spacing:.06em;text-transform:uppercase;transition:opacity .18s;}
+.sec-more:hover{opacity:.65;}
+
+/* ══ NEWS GRID ══ */
+.news-grid{max-width:1300px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.news-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;cursor:pointer;transition:all .22s;}
+.news-card:hover{border-color:var(--yellow);transform:translateY(-3px);box-shadow:var(--shadow);}
+.news-card-imgwrap{overflow:hidden;height:190px;}
+.news-card img{width:100%;height:190px;object-fit:cover;transition:transform .35s;}
+.news-card:hover img{transform:scale(1.05);}
+.nc-body{padding:16px;}
+.nc-cat{font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--yellow);font-family:'Roboto Condensed',sans-serif;margin-bottom:7px;}
+.nc-title{font-family:'Playfair Display',serif;font-size:15px;font-weight:700;color:var(--main);line-height:1.35;margin-bottom:7px;}
+.nc-summary{font-size:12px;color:var(--muted);line-height:1.55;margin-bottom:10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.nc-meta{font-size:10.5px;color:#555;display:flex;align-items:center;gap:8px;}
+.nc-meta .sep{width:3px;height:3px;background:#444;border-radius:50%;}
+
+/* ══ TRENDING + FEATURED ══ */
+.tf-wrap{max-width:1300px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+.trend-list{display:flex;flex-direction:column;}
+.trend-item{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--border);cursor:pointer;transition:padding-left .18s;}
+.trend-item:hover{padding-left:8px;}
+.trend-item:last-child{border-bottom:none;}
+.t-num{font-family:'Playfair Display',serif;font-size:26px;font-weight:900;color:var(--border2);line-height:1;flex-shrink:0;width:30px;margin-top:2px;}
+.t-cat{font-size:8.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--yellow);font-family:'Roboto Condensed',sans-serif;margin-bottom:3px;}
+.t-title{font-size:13.5px;font-weight:600;color:var(--main);line-height:1.35;}
+.t-date{font-size:10px;color:var(--muted);margin-top:5px;}
+.feat-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;cursor:pointer;transition:all .22s;}
+.feat-card:hover{border-color:var(--yellow);}
+.feat-card img{width:100%;height:240px;object-fit:cover;transition:transform .35s;}
+.feat-card:hover img{transform:scale(1.03);}
+.feat-body{padding:22px;}
+.feat-badge{display:inline-block;background:var(--red);color:var(--white);font-size:8.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:2px;font-family:'Roboto Condensed',sans-serif;margin-bottom:10px;}
+.feat-title{font-family:'Playfair Display',serif;font-size:18px;color:var(--white);line-height:1.3;margin-bottom:8px;}
+.feat-summary{font-size:12px;color:var(--muted);line-height:1.6;}
+
+/* ══ POSITIVE STORIES ══ */
+.pos-grid{max-width:1300px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+.pos-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;cursor:pointer;transition:all .22s;}
+.pos-card:hover{border-color:var(--green);transform:translateY(-2px);}
+.pos-card img{width:100%;height:140px;object-fit:cover;}
+.pos-body{padding:12px;}
+.pos-cat{font-size:8.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green);font-family:'Roboto Condensed',sans-serif;margin-bottom:5px;}
+.pos-title{font-size:12.5px;font-weight:600;color:var(--main);line-height:1.35;}
+
+/* ══ DIVIDER ══ */
+.divider{max-width:1300px;margin:40px auto;padding:0 20px;}
+.divider hr{border:none;border-top:1px solid var(--border);}
+
+/* ══ NEWSLETTER ══ */
+.nl-section{background:linear-gradient(135deg,#130f00 0%,#0a0a0a 100%);border-top:1px solid var(--border);border-bottom:1px solid var(--border);margin:48px 0;padding:52px 20px;text-align:center;}
+.nl-section h2{font-family:'Playfair Display',serif;font-size:26px;color:var(--white);margin-bottom:6px;}
+.nl-section p{font-size:13px;color:var(--muted);margin-bottom:24px;}
+.nl-form{display:flex;max-width:460px;margin:auto;border:1px solid var(--yellow);border-radius:var(--radius);overflow:hidden;}
+.nl-form input{flex:1;background:#0e0e0e;border:none;color:var(--white);padding:13px 16px;font-size:13px;outline:none;font-family:'Inter',sans-serif;}
+.nl-form input::placeholder{color:#444;}
+.nl-form button{background:var(--yellow);color:var(--black);border:none;padding:13px 22px;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-family:'Roboto Condensed',sans-serif;transition:background .18s;}
+.nl-form button:hover{background:var(--yellow2);}
+.nl-ok{display:none;margin-top:12px;font-size:13px;color:var(--yellow);}
+
+/* ══ FOOTER ══ */
+footer{background:#060606;border-top:3px solid var(--yellow);padding:44px 20px 20px;}
+.ftr{max-width:1300px;margin:auto;display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr;gap:36px;}
+.ftr-brand .logo{margin-bottom:14px;}
+.ftr-brand p{font-size:12.5px;color:var(--muted);line-height:1.65;max-width:260px;margin-bottom:18px;}
+.socials{display:flex;gap:8px;}
+.soc-btn{width:34px;height:34px;border-radius:50%;border:1px solid var(--border2);display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--muted);transition:all .18s;}
+.soc-btn:hover{border-color:var(--yellow);color:var(--yellow);}
+.ftr-col h4{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px;font-family:'Roboto Condensed',sans-serif;}
+.ftr-col ul{list-style:none;display:flex;flex-direction:column;gap:8px;}
+.ftr-col li a{font-size:12.5px;color:var(--muted);transition:color .18s;}
+.ftr-col li a:hover{color:var(--white);}
+.ftr-bottom{max-width:1300px;margin:28px auto 0;padding-top:18px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:11px;color:#444;}
+
+/* ══ OVERLAYS ══ */
+.overlay{display:none;position:fixed;inset:0;z-index:1000;background:var(--black);overflow-y:auto;-webkit-overflow-scrolling:touch;}
+.overlay.open{display:block;}
+.ov-close{position:fixed;top:16px;right:16px;width:38px;height:38px;border-radius:50%;background:var(--card);border:1px solid var(--border2);color:var(--main);font-size:16px;display:flex;align-items:center;justify-content:center;z-index:1001;transition:all .18s;}
+.ov-close:hover{border-color:var(--yellow);color:var(--yellow);}
+
+/* ══ ARTICLE ══ */
+.article-wrap{max-width:760px;margin:0 auto;padding:44px 20px 80px;}
+.art-cat{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow);font-family:'Roboto Condensed',sans-serif;margin-bottom:14px;}
+.art-title{font-family:'Playfair Display',serif;font-size:34px;line-height:1.2;color:var(--white);margin-bottom:16px;}
+.art-meta{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:26px;padding-bottom:18px;border-bottom:1px solid var(--border);}
+.art-meta strong{color:var(--body);}
+.art-img{width:100%;max-height:480px;object-fit:cover;border-radius:var(--radius);margin-bottom:30px;}
+.art-body{font-size:16px;color:var(--body);line-height:1.85;}
+.art-body p{margin-bottom:18px;}
+.share-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px;padding-top:22px;border-top:1px solid var(--border);}
+.sh-btn{padding:9px 16px;border-radius:4px;font-size:12px;font-weight:700;border:none;letter-spacing:.04em;font-family:'Roboto Condensed',sans-serif;text-transform:uppercase;transition:opacity .18s;}
+.sh-btn:hover{opacity:.82;}
+.sh-fb{background:#1877f2;color:#fff;}
+.sh-tw{background:#1da1f2;color:#fff;}
+.sh-wa{background:#25d366;color:#fff;}
+.sh-cp{background:var(--card);color:var(--main);border:1px solid var(--border2);}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px;}
+
+/* ══ SEARCH ══ */
+.search-ov{display:none;position:fixed;inset:0;z-index:1100;background:rgba(0,0,0,.97);align-items:flex-start;justify-content:center;padding-top:80px;}
+.search-ov.open{display:flex;}
+.search-box{width:100%;max-width:620px;padding:0 20px;}
+.search-input{width:100%;background:var(--card);border:2px solid var(--yellow);color:var(--white);font-size:20px;padding:16px 18px;border-radius:var(--radius);outline:none;font-family:'Inter',sans-serif;}
+.search-input::placeholder{color:#3a3a3a;}
+.search-close-btn{position:absolute;top:22px;right:24px;background:none;border:none;color:var(--muted);font-size:26px;}
+.search-results{margin-top:16px;display:flex;flex-direction:column;gap:10px;max-height:420px;overflow-y:auto;}
+.sr-item{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:13px 16px;cursor:pointer;transition:border .18s;}
+.sr-item:hover{border-color:var(--yellow);}
+.sr-cat{font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--yellow);font-family:'Roboto Condensed',sans-serif;margin-bottom:4px;}
+.sr-title{font-size:14px;font-weight:600;color:var(--white);}
+
+/* ══ ADMIN LOGIN ══ */
+.login-wrap{max-width:400px;margin:60px auto;padding:0 20px;}
+.login-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:36px 32px;}
+.login-logo{text-align:center;margin-bottom:28px;}
+.login-logo .logo-badge{margin:0 auto 10px;width:52px;height:52px;font-size:20px;}
+.login-logo h2{font-family:'Playfair Display',serif;font-size:22px;color:var(--white);}
+.login-logo p{font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;font-family:'Roboto Condensed',sans-serif;margin-top:4px;}
+.f-row{margin-bottom:18px;}
+.f-lbl{display:block;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:7px;font-family:'Roboto Condensed',sans-serif;}
+.f-inp{width:100%;background:#0e0e0e;border:1px solid var(--border2);border-radius:var(--radius);color:var(--main);padding:12px 14px;font-size:15px;font-family:'Inter',sans-serif;outline:none;transition:border .18s;-webkit-appearance:none;}
+.f-inp:focus{border-color:var(--yellow);}
+.btn-primary{width:100%;background:var(--yellow);color:var(--black);border:none;padding:14px;font-size:13px;font-weight:700;border-radius:var(--radius);letter-spacing:.07em;text-transform:uppercase;font-family:'Roboto Condensed',sans-serif;transition:background .18s;}
+.btn-primary:hover{background:var(--yellow2);}
+.err-msg{display:none;margin-top:12px;background:rgba(224,60,49,.12);border:1px solid #7a2a2a;border-radius:var(--radius);color:#e88;padding:10px 14px;font-size:12px;text-align:center;}
+.ok-msg{display:none;margin-top:12px;background:rgba(58,170,92,.12);border:1px solid #2a6a3a;border-radius:var(--radius);color:#7d7;padding:10px 14px;font-size:12px;}
+
+/* ══ ADMIN PANEL ══ */
+.admin-wrap{max-width:920px;margin:0 auto;padding:36px 20px 80px;}
+.admin-wrap h1{font-family:'Playfair Display',serif;font-size:26px;color:var(--white);margin-bottom:6px;}
+.admin-sub{font-size:12.5px;color:var(--muted);margin-bottom:28px;}
+.admin-form-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:28px;}
+.f-row-2{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.upload-zone{border:2px dashed var(--border2);border-radius:var(--radius);padding:36px 20px;text-align:center;cursor:pointer;transition:all .18s;background:#0e0e0e;}
+.upload-zone:hover{border-color:var(--yellow);background:var(--yellow-bg);}
+.upload-zone .uz-icon{font-size:32px;margin-bottom:10px;opacity:.45;}
+.upload-zone p{font-size:12px;color:var(--muted);}
+.upload-zone small{font-size:10px;color:#3a3a3a;}
+.img-prev{width:100%;max-height:260px;object-fit:cover;border-radius:var(--radius);margin-top:14px;display:none;}
+.f-textarea{height:180px;resize:vertical;}
+.admin-posts-list{margin-top:36px;}
+.admin-posts-list h2{font-family:'Playfair Display',serif;font-size:18px;color:var(--white);margin-bottom:14px;}
+.ap-item{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px;margin-bottom:10px;display:flex;align-items:center;gap:14px;}
+.ap-item img{width:68px;height:50px;object-fit:cover;border-radius:4px;flex-shrink:0;}
+.ap-info{flex:1;min-width:0;}
+.ap-info strong{font-size:13px;color:var(--main);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.ap-info span{font-size:10.5px;color:var(--muted);}
+.ap-btns{display:flex;gap:7px;flex-shrink:0;}
+.btn-sm{padding:6px 12px;border-radius:4px;font-size:11px;font-weight:600;border:1px solid var(--border2);color:var(--muted);background:none;transition:all .18s;font-family:'Roboto Condensed',sans-serif;letter-spacing:.04em;}
+.btn-sm:hover{border-color:var(--yellow);color:var(--yellow);}
+.btn-del{border-color:#3a2222;color:#855;}
+.btn-del:hover{background:var(--red);color:var(--white);border-color:var(--red);}
+
+/* ══ ABOUT / CONTACT ══ */
+.page-wrap{max-width:760px;margin:0 auto;padding:56px 20px 80px;}
+.page-eyebrow{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);font-family:'Roboto Condensed',sans-serif;margin-bottom:10px;}
+.page-h1{font-family:'Playfair Display',serif;font-size:38px;color:var(--white);margin-bottom:28px;line-height:1.15;}
+.page-body{font-size:15px;color:var(--body);line-height:1.85;}
+.page-body p{margin-bottom:16px;}
+.founder-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:26px;margin:28px 0;display:flex;gap:22px;align-items:center;}
+.founder-av{width:86px;height:86px;border-radius:50%;border:3px solid var(--yellow);background:var(--yellow);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:28px;font-weight:900;color:var(--black);flex-shrink:0;}
+.founder-name{font-family:'Playfair Display',serif;font-size:19px;color:var(--white);margin-bottom:3px;}
+.founder-role{font-size:10px;color:var(--yellow);letter-spacing:.1em;text-transform:uppercase;font-family:'Roboto Condensed',sans-serif;margin-bottom:8px;}
+.founder-bio{font-size:12.5px;color:var(--muted);line-height:1.6;}
+.contact-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:30px;margin-top:14px;}
+
+/* ══ RESPONSIVE ══ */
+@media(max-width:960px){
+  .hero-section{grid-template-columns:1fr;}
+  .hero-side{display:none;}
+  .news-grid{grid-template-columns:1fr 1fr;}
+  .pos-grid{grid-template-columns:1fr 1fr;}
+  .tf-wrap{grid-template-columns:1fr;}
+  .ftr{grid-template-columns:1fr 1fr;}
+  .related-grid{grid-template-columns:1fr 1fr;}
+  .f-row-2{grid-template-columns:1fr;}
+  .nav-links{display:none;}
+  .hamburger{display:flex;}
+}
+@media(max-width:600px){
+  .hdr{padding:0 14px;height:62px;}
+  .mob-nav{top:62px;}
+  .hero-section,.cats-wrap,.sec-title-wrap,.news-grid,.pos-grid,.tf-wrap,.divider{padding:0 14px;}
+  .hero-title{font-size:20px;}
+  .news-grid{grid-template-columns:1fr;}
+  .pos-grid{grid-template-columns:1fr 1fr;}
+  .ftr{grid-template-columns:1fr;}
+  .ftr-bottom{flex-direction:column;text-align:center;}
+  .art-title{font-size:24px;}
+  .related-grid{grid-template-columns:1fr;}
+  .page-h1{font-size:28px;}
+  .founder-card{flex-direction:column;text-align:center;}
+  .f-inp,.f-textarea{font-size:16px!important;}
+  .admin-wrap,.login-wrap{padding:24px 14px 80px;}
+  .ap-item{flex-wrap:wrap;}
+  .ap-btns{width:100%;}
+}
+</style>
+</head>
+<body>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-track" id="tickerTrack">
+    <span>Pak Scope — Pakistan's credible digital media platform</span>
+    <span>Delivering honest journalism, uplifting stories &amp; real insights from across Pakistan</span>
+    <span>Covering Politics · Business · Technology · Sports · Education · Entertainment</span>
+    <span>Credible News. Positive Stories. Real Pakistan. 🇵🇰</span>
+    <span>Follow Pak Scope on Facebook · Instagram · YouTube · X</span>
+    <span>Pak Scope — Pakistan's credible digital media platform</span>
+    <span>Delivering honest journalism, uplifting stories &amp; real insights from across Pakistan</span>
+    <span>Covering Politics · Business · Technology · Sports · Education · Entertainment</span>
+    <span>Credible News. Positive Stories. Real Pakistan. 🇵🇰</span>
+    <span>Follow Pak Scope on Facebook · Instagram · YouTube · X</span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="hdr">
+    <div class="logo" id="logoBtn">
+      <div class="logo-badge">PS</div>
+      <div class="logo-text">
+        <h1>PAK SCOPE</h1>
+        <p>Pakistan Affairs • Current Events • Insights</p>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#" onclick="goHome()">Home</a>
+      <a href="#" onclick="filterCat('Pakistan')">Pakistan</a>
+      <a href="#" onclick="filterCat('Politics')">Politics</a>
+      <a href="#" onclick="filterCat('Business')">Business</a>
+      <a href="#" onclick="filterCat('Technology')">Tech</a>
+      <a href="#" onclick="filterCat('Sports')">Sports</a>
+      <a href="#" onclick="openPage('aboutPage')">About</a>
+      <a href="#" onclick="openPage('contactPage')">Contact</a>
+    </nav>
+    <div class="hdr-right">
+      <button class="btn-search" onclick="openSearch()">🔍 Search</button>
+      <button class="hamburger" id="hamBtn" onclick="toggleMobNav()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<nav class="mob-nav" id="mobNav">
+  <a href="#" onclick="goHome();closeMobNav()">🏠 Home</a>
+  <a href="#" onclick="filterCat('Pakistan');closeMobNav()">Pakistan</a>
+  <a href="#" onclick="filterCat('Politics');closeMobNav()">Politics</a>
+  <a href="#" onclick="filterCat('Business');closeMobNav()">Business</a>
+  <a href="#" onclick="filterCat('Technology');closeMobNav()">Technology</a>
+  <a href="#" onclick="filterCat('Sports');closeMobNav()">Sports</a>
+  <a href="#" onclick="filterCat('Education');closeMobNav()">Education</a>
+  <a href="#" onclick="filterCat('Entertainment');closeMobNav()">Entertainment</a>
+  <a href="#" onclick="filterCat('Positive Stories');closeMobNav()">✨ Positive Stories</a>
+  <a href="#" onclick="openPage('aboutPage');closeMobNav()">About Pak Scope</a>
+  <a href="#" onclick="openPage('contactPage');closeMobNav()">Contact Us</a>
+</nav>
+
+<!-- ══ HOME PAGE ══ -->
+<div id="homePage">
+
+  <!-- HERO -->
+  <div class="hero-section" id="heroSection">
+    <div class="hero-main" id="heroMain">
+      <img class="hero-main-img" id="heroImg" src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=900&q=80" alt="Hero">
+      <div class="hero-gradient"></div>
+      <div class="hero-content">
+        <span class="h-badge" id="heroCat">Pakistan</span>
+        <h2 class="hero-title" id="heroTitle">Pak Scope Launches: A New Voice for Credible Pakistani Digital Media</h2>
+        <div class="hero-meta">
+          <span id="heroAuthor">Pak Scope</span>
+          <span id="heroDate">June 10, 2026</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-side" id="heroSide"></div>
+  </div>
+
+  <!-- CATEGORIES -->
+  <div class="cats-wrap">
+    <span class="cat-lbl">Filter:</span>
+    <button class="cat-pill active" onclick="filterCat('All',this)">All</button>
+    <button class="cat-pill" onclick="filterCat('Pakistan',this)">Pakistan</button>
+    <button class="cat-pill" onclick="filterCat('Politics',this)">Politics</button>
+    <button class="cat-pill" onclick="filterCat('Business',this)">Business</button>
+    <button class="cat-pill" onclick="filterCat('Technology',this)">Technology</button>
+    <button class="cat-pill" onclick="filterCat('Sports',this)">Sports</button>
+    <button class="cat-pill" onclick="filterCat('Education',this)">Education</button>
+    <button class="cat-pill" onclick="filterCat('Entertainment',this)">Entertainment</button>
+    <button class="cat-pill" onclick="filterCat('Positive Stories',this)">✨ Positive</button>
+  </div>
+
+  <!-- LATEST NEWS -->
+  <div class="sec-title-wrap">
+    <div class="sec-title">Latest News</div>
+    <a href="#" class="sec-more">View All →</a>
+  </div>
+  <div class="news-grid" id="newsGrid"></div>
+
+  <div class="divider"><hr></div>
+
+  <!-- TRENDING -->
+  <div class="sec-title-wrap">
+    <div class="sec-title">Trending Stories</div>
+    <a href="#" class="sec-more">See More →</a>
+  </div>
+  <div class="tf-wrap">
+    <div class="trend-list" id="trendList"></div>
+    <div class="feat-card" id="featCard">
+      <img id="featImg" src="https://images.unsplash.com/photo-1591696205602-2f950c417cb9?w=700&q=80" alt="Featured">
+      <div class="feat-body">
+        <span class="feat-badge">Featured</span>
+        <div class="feat-title" id="featTitle">Youth Entrepreneurs from KPK Are Changing Pakistan's Economic Landscape</div>
+        <div class="feat-summary" id="featSummary">A new wave of young entrepreneurs from Khyber Pakhtunkhwa is driving innovation and creating employment across Pakistan.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"><hr></div>
+
+  <!-- POSITIVE STORIES -->
+  <div class="sec-title-wrap">
+    <div class="sec-title">✨ Positive Stories</div>
+    <a href="#" class="sec-more">View All →</a>
+  </div>
+  <div class="pos-grid" id="posGrid"></div>
+
+  <!-- NEWSLETTER -->
+  <div class="nl-section">
+    <h2>Stay Informed. Stay Pakistani. 🇵🇰</h2>
+    <p>Get credible news and positive stories delivered to your inbox every morning.</p>
+    <div class="nl-form">
+      <input type="email" id="nlEmail" placeholder="Enter your email address">
+      <button onclick="nlSubscribe()">Subscribe</button>
+    </div>
+    <div class="nl-ok" id="nlOk">✓ Subscribed! Shukriya for joining Pak Scope.</div>
+  </div>
+
+</div><!-- /homePage -->
+
+<!-- ══ ARTICLE OVERLAY ══ -->
+<div class="overlay" id="articlePage">
+  <button class="ov-close" onclick="closePage('articlePage')">✕</button>
+  <div class="article-wrap">
+    <div class="art-cat" id="aCat"></div>
+    <h1 class="art-title" id="aTitle"></h1>
+    <div class="art-meta">
+      <span>By <strong id="aAuthor"></strong></span>
+      <span id="aDate"></span>
+    </div>
+    <img class="art-img" id="aImg" alt="Article Image">
+    <div class="art-body" id="aBody"></div>
+    <div class="share-row">
+      <button class="sh-btn sh-fb" onclick="share('fb')">📘 Facebook</button>
+      <button class="sh-btn sh-tw" onclick="share('tw')">🐦 Twitter</button>
+      <button class="sh-btn sh-wa" onclick="share('wa')">💬 WhatsApp</button>
+      <button class="sh-btn sh-cp" onclick="share('cp')">🔗 Copy Link</button>
+    </div>
+    <div style="margin-top:40px">
+      <div class="sec-title-wrap" style="max-width:100%;padding:0;margin:0 0 14px">
+        <div class="sec-title" style="font-size:17px">Related Articles</div>
+      </div>
+      <div class="related-grid" id="relatedGrid"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ ADMIN LOGIN OVERLAY ══ -->
+<div class="overlay" id="loginPage">
+  <button class="ov-close" onclick="closePage('loginPage')">✕</button>
+  <div class="login-wrap">
+    <div class="login-card">
+      <div class="login-logo">
+        <div class="logo-badge">PS</div>
+        <h2>Admin Login</h2>
+        <p>Pak Scope • Restricted Access</p>
+      </div>
+      <div class="f-row">
+        <label class="f-lbl">Username</label>
+        <input class="f-inp" type="text" id="lusr" placeholder="Enter username" onkeydown="if(event.key==='Enter')doLogin()">
+      </div>
+      <div class="f-row">
+        <label class="f-lbl">Password</label>
+        <input class="f-inp" type="password" id="lpwd" placeholder="Enter password" onkeydown="if(event.key==='Enter')doLogin()">
+      </div>
+      <button class="btn-primary" onclick="doLogin()">Login to Admin Panel</button>
+      <div class="err-msg" id="loginErr">❌ Incorrect username or password. Please try again.</div>
+    </div>
+    <p style="text-align:center;margin-top:16px;font-size:11px;color:#333;">This area is restricted to authorized personnel only.</p>
+  </div>
+</div>
+
+<!-- ══ ADMIN PANEL OVERLAY ══ -->
+<div class="overlay" id="adminPage">
+  <button class="ov-close" onclick="closePage('adminPage')">✕</button>
+  <div class="admin-wrap">
+    <h1>📋 Admin Dashboard</h1>
+    <p class="admin-sub">Upload photos, write articles, and manage all Pak Scope content from here.</p>
+
+    <div class="admin-form-card">
+      <div class="f-row-2">
+        <div class="f-row">
+          <label class="f-lbl">Article Headline *</label>
+          <input class="f-inp" type="text" id="pTitle" placeholder="Enter news headline...">
+        </div>
+        <div class="f-row">
+          <label class="f-lbl">Category *</label>
+          <select class="f-inp" id="pCat">
+            <option>Pakistan</option>
+            <option>Politics</option>
+            <option>Business</option>
+            <option>Technology</option>
+            <option>Sports</option>
+            <option>Education</option>
+            <option>Entertainment</option>
+            <option>Positive Stories</option>
+          </select>
+        </div>
+      </div>
+      <div class="f-row-2">
+        <div class="f-row">
+          <label class="f-lbl">Author Name</label>
+          <input class="f-inp" type="text" id="pAuthor" placeholder="Pak Scope" value="Pak Scope">
+        </div>
+        <div class="f-row">
+          <label class="f-lbl">Short Summary (for card) *</label>
+          <input class="f-inp" type="text" id="pSummary" placeholder="Brief 1-2 line description...">
+        </div>
+      </div>
+      <div class="f-row">
+        <label class="f-lbl">Upload Photo</label>
+        <div class="upload-zone" onclick="document.getElementById('pFile').click()">
+          <input type="file" id="pFile" accept="image/*" style="display:none" onchange="previewFile(event)">
+          <div class="uz-icon">📷</div>
+          <p>Tap to upload photo from gallery</p>
+          <small>JPG · PNG · WEBP supported</small>
+        </div>
+        <img class="img-prev" id="pPreview" alt="Preview">
+      </div>
+      <div class="f-row">
+        <label class="f-lbl">Full Article / Caption *</label>
+        <textarea class="f-inp f-textarea" id="pBody" placeholder="Write the full article, story, or caption here. You can write as much as you want..."></textarea>
+      </div>
+      <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:18px;">
+        <label style="display:flex;align-items:center;gap:7px;font-size:12px;color:var(--muted);cursor:pointer;">
+          <input type="checkbox" id="pFeatured"> Mark as Featured Story
+        </label>
+        <label style="display:flex;align-items:center;gap:7px;font-size:12px;color:var(--muted);cursor:pointer;">
+          <input type="checkbox" id="pHero"> Set as Hero (Top Story)
+        </label>
+      </div>
+      <button class="btn-primary" onclick="publishPost()" style="width:auto;padding:14px 36px;">🚀 Publish Article</button>
+      <div class="ok-msg" id="pubOk">✓ Article published! It is now live on the homepage.</div>
+    </div>
+
+    <div class="admin-posts-list">
+      <h2>Published Articles</h2>
+      <div id="apList"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ ABOUT OVERLAY ══ -->
+<div class="overlay" id="aboutPage">
+  <button class="ov-close" onclick="closePage('aboutPage')">✕</button>
+  <div class="page-wrap">
+    <div class="page-eyebrow">About Us</div>
+    <h1 class="page-h1">Who We Are</h1>
+    <div class="founder-card">
+      <div class="founder-av">PS</div>
+      <div>
+        <div class="founder-name">Pak Scope</div>
+        <div class="founder-role">Digital Media Platform · Pakistan</div>
+        <div class="founder-bio">A dedicated team committed to delivering credible journalism, uplifting stories, and real insights from every corner of Pakistan.</div>
+      </div>
+    </div>
+    <div class="page-body">
+      <p>Pak Scope is a modern digital media platform dedicated to covering Pakistan Affairs, Current Events, and in-depth Insights. We believe in journalism that is credible, positive, and deeply rooted in the real experiences of Pakistani people.</p>
+      <p>Built with the vision that Pakistan deserves media celebrating its achievements, reporting challenges honestly, and amplifying voices of extraordinary people across every province.</p>
+      <p style="color:var(--yellow);font-style:italic;">"Credible News. Positive Stories. Real Pakistan."</p>
+      <p>We cover national politics to local heroes, technology breakthroughs to inspiring educational journeys. Our goal is to be the most trusted Pakistani digital news platform across all categories.</p>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;">
+      <a href="#" style="padding:10px 18px;border:1px solid var(--yellow);border-radius:var(--radius);font-size:12px;font-weight:700;color:var(--yellow);font-family:'Roboto Condensed',sans-serif;letter-spacing:.05em;">📘 Facebook</a>
+      <a href="#" style="padding:10px 18px;border:1px solid var(--yellow);border-radius:var(--radius);font-size:12px;font-weight:700;color:var(--yellow);font-family:'Roboto Condensed',sans-serif;letter-spacing:.05em;">📸 Instagram</a>
+      <a href="#" style="padding:10px 18px;border:1px solid var(--yellow);border-radius:var(--radius);font-size:12px;font-weight:700;color:var(--yellow);font-family:'Roboto Condensed',sans-serif;letter-spacing:.05em;">▶️ YouTube</a>
+      <a href="#" style="padding:10px 18px;border:1px solid var(--yellow);border-radius:var(--radius);font-size:12px;font-weight:700;color:var(--yellow);font-family:'Roboto Condensed',sans-serif;letter-spacing:.05em;">𝕏 Twitter</a>
+    </div>
+  </div>
+</div>
+
+<!-- ══ CONTACT OVERLAY ══ -->
+<div class="overlay" id="contactPage">
+  <button class="ov-close" onclick="closePage('contactPage')">✕</button>
+  <div class="page-wrap">
+    <div class="page-eyebrow">Get In Touch</div>
+    <h1 class="page-h1">Contact Us</h1>
+    <div class="page-body">
+      <p>Have a story tip, feedback, or partnership inquiry? We would love to hear from you. Pak Scope is always open to community stories and collaboration.</p>
+    </div>
+    <div class="contact-card">
+      <div class="f-row"><label class="f-lbl">Your Name</label><input class="f-inp" type="text" placeholder="Muhammad Ali"></div>
+      <div class="f-row"><label class="f-lbl">Email Address</label><input class="f-inp" type="email" placeholder="yourname@example.com"></div>
+      <div class="f-row"><label class="f-lbl">Subject</label><input class="f-inp" type="text" placeholder="Story Tip / Feedback / Partnership"></div>
+      <div class="f-row"><label class="f-lbl">Message</label><textarea class="f-inp" style="height:130px;" placeholder="Write your message here..."></textarea></div>
+      <button class="btn-primary" style="width:auto;padding:13px 32px;" onclick="sendContact()">Send Message</button>
+      <div class="ok-msg" id="contactOk">✓ Message sent! We will respond within 24 hours. Shukriya!</div>
+    </div>
+    <div style="margin-top:24px;padding-top:20px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:6px;">
+      <p style="font-size:12.5px;color:var(--muted);">📍 Pakistan</p>
+      <p style="font-size:12.5px;color:var(--muted);">📧 contact@pakscope.pk</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ SEARCH OVERLAY ══ -->
+<div class="search-ov" id="searchOv">
+  <button class="search-close-btn" onclick="closeSearch()">✕</button>
+  <div class="search-box">
+    <input class="search-input" id="searchInp" type="text" placeholder="Search Pak Scope..." oninput="doSearch(this.value)">
+    <div class="search-results" id="searchRes"></div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ftr">
+    <div class="ftr-brand">
+      <div class="logo" style="margin-bottom:14px;">
+        <div class="logo-badge">PS</div>
+        <div class="logo-text">
+          <h1>PAK SCOPE</h1>
+          <p>Pakistan Affairs • Current Events • Insights</p>
+        </div>
+      </div>
+      <p>Credible news, positive stories, and real Pakistan. Covering all of Pakistan with honesty and purpose.</p>
+      <div class="socials">
+        <a href="#" class="soc-btn">f</a>
+        <a href="#" class="soc-btn">📸</a>
+        <a href="#" class="soc-btn">▶</a>
+        <a href="#" class="soc-btn">𝕏</a>
+      </div>
+    </div>
+    <div class="ftr-col">
+      <h4>Categories</h4>
+      <ul>
+        <li><a href="#" onclick="filterCat('Pakistan')">Pakistan</a></li>
+        <li><a href="#" onclick="filterCat('Politics')">Politics</a></li>
+        <li><a href="#" onclick="filterCat('Business')">Business</a></li>
+        <li><a href="#" onclick="filterCat('Technology')">Technology</a></li>
+        <li><a href="#" onclick="filterCat('Sports')">Sports</a></li>
+        <li><a href="#" onclick="filterCat('Education')">Education</a></li>
+        <li><a href="#" onclick="filterCat('Positive Stories')">Positive Stories</a></li>
+      </ul>
+    </div>
+    <div class="ftr-col">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="#" onclick="openPage('aboutPage')">About Pak Scope</a></li>
+        <li><a href="#" onclick="openPage('contactPage')">Contact Us</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Use</a></li>
+      </ul>
+    </div>
+    <div class="ftr-col">
+      <h4>Follow Us</h4>
+      <ul>
+        <li><a href="#">Facebook / Pak Scope</a></li>
+        <li><a href="#">Instagram / Pak Scope</a></li>
+        <li><a href="#">YouTube / Pak Scope</a></li>
+        <li><a href="#">X (Twitter) / Pak Scope</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ftr-bottom">
+    <span>© 2026 Pak Scope. All rights reserved. Credible News. Positive Stories. Real Pakistan. 🇵🇰</span>
+    <span>Pakistan 🇵🇰</span>
+  </div>
+</footer>
+
+<!-- SECRET ADMIN ACCESS: bottom-right invisible tap zone -->
+<div onclick="openAdminLogin()" style="position:fixed;bottom:0;right:0;width:64px;height:64px;z-index:9999;background:transparent;-webkit-tap-highlight-color:transparent;"></div>
+
+<script>
+// ════ DATA ════
+let posts = [
+  {id:1,title:"Pak Scope Launches: A New Voice for Credible Pakistani Digital Media",cat:"Pakistan",summary:"Pak Scope – a platform dedicated to credible news and positive stories across Pakistan, covering affairs from every province.",body:`<p>Pak Scope, a bold new digital media platform, has officially launched with a mission to bring credible, balanced, and positive news from across Pakistan to readers everywhere.</p><p>Pak Scope aims to fill the gap between sensationalist media and the real stories that define Pakistan's people, culture, and progress. The platform is built for a generation that wants journalism rooted in truth.</p><p>"Pakistan has extraordinary stories waiting to be told. Pak Scope is about giving those stories the platform they deserve – credible, professional, and focused on our real nation."</p><p>The platform covers Pakistan affairs, politics, business, technology, sports, education, entertainment, and a dedicated section for positive stories that highlight achievements and inspire readers.</p><p>Pak Scope is active on Facebook, Instagram, YouTube, and X under the handle /pakscope.</p>`,author:"Pak Scope",date:"June 10, 2026",img:"https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=900&q=80",featured:true,hero:true},
+  {id:2,title:"Youth Entrepreneurs from KPK Are Changing Pakistan's Economic Landscape",cat:"Business",summary:"A new wave of young entrepreneurs from Khyber Pakhtunkhwa is driving innovation and creating employment opportunities across Pakistan.",body:`<p>A remarkable transformation is underway in Khyber Pakhtunkhwa, where a generation of young entrepreneurs are building businesses that are reshaping Pakistan's broader economic narrative.</p><p>From tech startups in Peshawar to agri-business ventures across the region, the entrepreneurial spirit is breaking barriers and proving that innovation has no geographic limits.</p><p>These business leaders are leveraging digital tools, accessing international markets, and hiring locally — creating a ripple effect of economic opportunity in communities that were previously underserved.</p><p>Government initiatives, combined with growing private sector interest and digital connectivity, have created fertile ground for this entrepreneurial boom.</p>`,author:"Pak Scope",date:"June 9, 2026",img:"https://images.unsplash.com/photo-1591696205602-2f950c417cb9?w=700&q=80",featured:true,hero:false},
+  {id:3,title:"Pakistan's Technology Sector Records Unprecedented Export Growth",cat:"Technology",summary:"IT exports from Pakistan have crossed record levels as global demand for Pakistani software talent continues to surge in 2026.",body:`<p>Pakistan's information technology sector has achieved record export figures, reflecting the growing global recognition of Pakistani software engineers, developers, and digital professionals.</p><p>According to industry reports, freelancing income and formal IT exports combined have positioned Pakistan as one of the fastest-growing technology talent markets in Asia.</p><p>Major technology hubs in Karachi, Lahore, and Islamabad are expanding, with newer cities emerging as significant contributors to the digital economy.</p><p>This growth signals a structural shift in Pakistan's economy — one driven by human capital, education, and the determination of a young, tech-savvy population.</p>`,author:"Pak Scope Tech",date:"June 8, 2026",img:"https://images.unsplash.com/photo-1488229297570-58520851e68d?w=700&q=80",featured:false,hero:false},
+  {id:4,title:"Pakistan Cricket Team Eyes Historic Series Win",cat:"Sports",summary:"Pakistan's cricket squad is showing renewed form and determination heading into a crucial international series.",body:`<p>Pakistan's cricket team is building momentum ahead of what could be one of the most significant series in recent years, with players showing exceptional form in training and warm-up matches.</p><p>The squad, a blend of experienced campaigners and exciting young talent, has been praised for its team unity and tactical preparation.</p><p>Fans across Pakistan are rallying behind the green shirts, with social media buzzing with excitement and support.</p><p>Pakistan has historically produced some of cricket's most iconic moments when it matters most — and this team appears ready to add another chapter to that storied legacy.</p>`,author:"Pak Scope Sports",date:"June 8, 2026",img:"https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=700&q=80",featured:false,hero:false},
+  {id:5,title:"Digital Learning Initiative Reaches Remote Areas of KPK",cat:"Education",summary:"A new program is connecting thousands of students in remote villages with quality digital education resources.",body:`<p>A transformative education initiative is bringing digital learning resources to thousands of students in remote areas of Khyber Pakhtunkhwa, bridging the educational divide between urban and rural youth.</p><p>The program combines solar-powered devices, offline learning content, and community teacher training, and has already reached over 50 villages across the province.</p><p>Students who previously had limited access to quality educational materials are now engaging with curriculum-aligned digital content and interactive lessons.</p><p>Community response has been overwhelmingly positive, with parents, teachers, and local leaders all praising the initiative as a game-changer for their children's futures.</p>`,author:"Pak Scope Education",date:"June 7, 2026",img:"https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=700&q=80",featured:false,hero:false},
+  {id:6,title:"Lahore Cultural Festival Draws Record Visitors from Across Pakistan",cat:"Entertainment",summary:"The annual cultural festival in Lahore has become a grand celebration of Pakistan's rich heritage and artistic talent.",body:`<p>Lahore's renowned cultural festival has once again demonstrated the enduring power of Pakistan's artistic and cultural heritage, drawing record-breaking attendance from visitors across the country.</p><p>The festival celebrates music, art, food, literature, and craft traditions from all four provinces plus Azad Kashmir and Gilgit-Baltistan.</p><p>This year's highlights included performances by renowned classical musicians, contemporary art installations by emerging Pakistani artists, and a book fair that generated significant public interest.</p><p>The event also provided a major economic boost to local businesses and the hospitality sector, underscoring the potential of cultural tourism.</p>`,author:"Pak Scope",date:"June 6, 2026",img:"https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=700&q=80",featured:false,hero:false},
+  {id:7,title:"Young Doctor Wins International Medical Research Award",cat:"Positive Stories",summary:"A young Pakistani physician has won a prestigious international award for groundbreaking research on infectious diseases affecting rural communities.",body:`<p>A young physician and researcher from Pakistan has won the prestigious International Young Researcher Award in Medical Sciences — becoming one of the few Pakistanis to receive this honor.</p><p>The research focused on developing a cost-effective diagnostic protocol for a common infectious disease that disproportionately affects rural communities in developing nations, including Pakistan.</p><p>The doctor, who completed medical education entirely in Pakistan, credits the support of family, mentors, and the Pakistani medical community for the achievement.</p><p>"This award belongs to Pakistan. I hope it inspires every young person to pursue their dreams in science," said the award recipient upon accepting the honor.</p>`,author:"Pak Scope",date:"June 5, 2026",img:"https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=700&q=80",featured:false,hero:false},
+  {id:8,title:"Pakistan Achieves Milestone in Renewable Energy Capacity",cat:"Business",summary:"New wind and solar projects have significantly boosted Pakistan's clean energy generation, reducing dependence on imported fuel.",body:`<p>Pakistan has reached a significant milestone in its clean energy transition, with newly commissioned wind and solar projects adding thousands of megawatts to the national grid.</p><p>The projects, spread across Sindh, Punjab, and Balochistan, represent the largest single-year addition to Pakistan's renewable energy capacity on record.</p><p>Energy analysts have called the development transformational, noting that consistent investment in renewables could stabilize electricity costs and improve supply reliability.</p><p>The milestone also signals to international investors that Pakistan's energy sector is maturing and offers substantial opportunities for further clean energy development.</p>`,author:"Pak Scope Business",date:"June 4, 2026",img:"https://images.unsplash.com/photo-1509391366360-2e959784a276?w=700&q=80",featured:false,hero:false}
+];
+
+let loggedIn = false;
+let activeFilter = 'All';
+let currentArt = null;
+const ADMIN_USER = 'pakscope';
+const ADMIN_PASS = 'pakscope786';
+
+// ════ RENDER ════
+function renderAll() {
+  renderGrid(activeFilter);
+  renderHeroSide();
+  renderTrending();
+  renderPositive();
+  renderAdminList();
+  updateHero();
+}
+
+function updateHero() {
+  const hero = posts.find(p => p.hero) || posts[0];
+  document.getElementById('heroImg').src = hero.img;
+  document.getElementById('heroTitle').textContent = hero.title;
+  document.getElementById('heroCat').textContent = hero.cat;
+  document.getElementById('heroAuthor').textContent = hero.author;
+  document.getElementById('heroDate').textContent = hero.date;
+  document.getElementById('heroMain').onclick = () => openArticle(hero.id);
+}
+
+function renderHeroSide() {
+  const side = document.getElementById('heroSide');
+  side.innerHTML = posts.slice(1,5).map(p=>`
+    <div class="side-item" onclick="openArticle(${p.id})">
+      <img src="${p.img}" alt="${p.title}" loading="lazy">
+      <div class="side-item-body">
+        <div class="side-cat">${p.cat}</div>
+        <div class="side-title">${p.title}</div>
+        <div class="side-date">${p.date}</div>
+      </div>
+    </div>`).join('');
+}
+
+function renderGrid(filter) {
+  const grid = document.getElementById('newsGrid');
+  const filtered = filter === 'All' ? posts : posts.filter(p=>p.cat===filter);
+  grid.innerHTML = filtered.slice(0,6).map(p=>`
+    <div class="news-card" onclick="openArticle(${p.id})">
+      <div class="news-card-imgwrap"><img src="${p.img}" alt="${p.title}" loading="lazy"></div>
+      <div class="nc-body">
+        <div class="nc-cat">${p.cat}</div>
+        <div class="nc-title">${p.title}</div>
+        <div class="nc-summary">${p.summary}</div>
+        <div class="nc-meta"><span>${p.author}</span><span class="sep"></span><span>${p.date}</span></div>
+      </div>
+    </div>`).join('') || '<p style="color:var(--muted);padding:20px;grid-column:1/-1;">No articles in this category yet.</p>';
+}
+
+function renderTrending() {
+  document.getElementById('trendList').innerHTML = posts.slice(0,5).map((p,i)=>`
+    <div class="trend-item" onclick="openArticle(${p.id})">
+      <div class="t-num">0${i+1}</div>
+      <div>
+        <div class="t-cat">${p.cat}</div>
+        <div class="t-title">${p.title}</div>
+        <div class="t-date">${p.date}</div>
+      </div>
+    </div>`).join('');
+  const fp = posts.find(p=>p.featured) || posts[1];
+  document.getElementById('featImg').src = fp.img;
+  document.getElementById('featTitle').textContent = fp.title;
+  document.getElementById('featSummary').textContent = fp.summary;
+  document.getElementById('featCard').onclick = () => openArticle(fp.id);
+}
+
+function renderPositive() {
+  const pos = posts.filter(p=>p.cat==='Positive Stories').concat(posts.filter(p=>p.cat!=='Positive Stories')).slice(0,4);
+  document.getElementById('posGrid').innerHTML = pos.map(p=>`
+    <div class="pos-card" onclick="openArticle(${p.id})">
+      <img src="${p.img}" alt="${p.title}" loading="lazy">
+      <div class="pos-body">
+        <div class="pos-cat">${p.cat}</div>
+        <div class="pos-title">${p.title}</div>
+      </div>
+    </div>`).join('');
+}
+
+function renderAdminList() {
+  document.getElementById('apList').innerHTML = posts.map(p=>`
+    <div class="ap-item">
+      <img src="${p.img}" alt="${p.title}">
+      <div class="ap-info">
+        <strong>${p.title}</strong>
+        <span>${p.cat} · ${p.date}</span>
+      </div>
+      <div class="ap-btns">
+        <button class="btn-sm" onclick="editPost(${p.id})">✏️ Edit</button>
+        <button class="btn-sm btn-del" onclick="delPost(${p.id})">🗑 Delete</button>
+      </div>
+    </div>`).join('');
+}
+
+// ════ ARTICLE ════
+function openArticle(id) {
+  const p = posts.find(x=>x.id===id);
+  if(!p) return;
+  currentArt = p;
+  document.getElementById('aCat').textContent = p.cat;
+  document.getElementById('aTitle').textContent = p.title;
+  document.getElementById('aAuthor').textContent = p.author;
+  document.getElementById('aDate').textContent = p.date;
+  document.getElementById('aImg').src = p.img;
+  document.getElementById('aBody').innerHTML = p.body;
+  const related = posts.filter(x=>x.id!==id&&x.cat===p.cat).slice(0,3);
+  document.getElementById('relatedGrid').innerHTML = related.map(r=>`
+    <div class="news-card" onclick="openArticle(${r.id})">
+      <div class="news-card-imgwrap"><img src="${r.img}" alt="${r.title}" loading="lazy"></div>
+      <div class="nc-body">
+        <div class="nc-cat">${r.cat}</div>
+        <div class="nc-title">${r.title}</div>
+        <div class="nc-meta"><span>${r.date}</span></div>
+      </div>
+    </div>`).join('') || '<p style="color:var(--muted);font-size:13px;">No related articles yet.</p>';
+  openPage('articlePage');
+}
+
+// ════ PAGES ════
+function openPage(id) {
+  document.querySelectorAll('.overlay').forEach(o=>o.classList.remove('open'));
+  document.getElementById('homePage').style.display = '';
+  const el = document.getElementById(id);
+  if(el){ el.classList.add('open'); el.scrollTop=0; }
+}
+
+function closePage(id) {
+  document.getElementById(id).classList.remove('open');
+}
+
+function goHome() {
+  document.querySelectorAll('.overlay').forEach(o=>o.classList.remove('open'));
+  document.getElementById('homePage').style.display='';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+// ════ FILTER ════
+function filterCat(cat, el) {
+  activeFilter = cat;
+  document.querySelectorAll('.cat-pill').forEach(p=>p.classList.remove('active'));
+  if(el) el.classList.add('active');
+  renderGrid(cat);
+  goHome();
+  setTimeout(()=>{
+    const g = document.getElementById('newsGrid');
+    if(g) g.scrollIntoView({behavior:'smooth',block:'start'});
+  },100);
+}
+
+// ════ ADMIN AUTH ════
+function openAdminLogin() {
+  if(loggedIn){ openPage('adminPage'); return; }
+  openPage('loginPage');
+  setTimeout(()=>document.getElementById('lusr').focus(),200);
+}
+
+function doLogin() {
+  const u = document.getElementById('lusr').value.trim();
+  const p = document.getElementById('lpwd').value;
+  if(u===ADMIN_USER && p===ADMIN_PASS){
+    loggedIn = true;
+    document.getElementById('loginErr').style.display='none';
+    document.getElementById('lusr').value='';
+    document.getElementById('lpwd').value='';
+    closePage('loginPage');
+    renderAdminList();
+    openPage('adminPage');
+  } else {
+    document.getElementById('loginErr').style.display='block';
+    document.getElementById('lpwd').value='';
+    document.getElementById('lpwd').focus();
+  }
+}
+
+// ════ PUBLISH ════
+function previewFile(e) {
+  const file = e.target.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = ev => {
+    const img = document.getElementById('pPreview');
+    img.src = ev.target.result;
+    img.style.display='block';
+  };
+  reader.readAsDataURL(file);
+}
+
+function publishPost() {
+  const title = document.getElementById('pTitle').value.trim();
+  const cat   = document.getElementById('pCat').value;
+  const author= document.getElementById('pAuthor').value.trim() || 'Pak Scope';
+  const summary=document.getElementById('pSummary').value.trim();
+  const body  = document.getElementById('pBody').value.trim();
+  const isFeat= document.getElementById('pFeatured').checked;
+  const isHero= document.getElementById('pHero').checked;
+  const prev  = document.getElementById('pPreview');
+  const imgSrc= (prev.style.display!=='none'&&prev.src&&prev.src.length>10)
+    ? prev.src
+    : 'https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=700&q=80';
+
+  if(!title||!summary||!body){ alert('Please fill Headline, Summary and Article body.'); return; }
+
+  if(isHero) posts.forEach(p=>p.hero=false);
+  if(isFeat) posts.forEach(p=>p.featured=false);
+
+  const np = {
+    id: Date.now(), title, cat, summary,
+    body: body.split('\n').filter(l=>l.trim()).map(l=>`<p>${l}</p>`).join(''),
+    author,
+    date: new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'}),
+    img: imgSrc, featured: isFeat, hero: isHero
+  };
+  posts.unshift(np);
+  renderAll();
+
+  // Reset
+  ['pTitle','pSummary','pBody'].forEach(id=>document.getElementById(id).value='');
+  document.getElementById('pAuthor').value='Pak Scope';
+  prev.style.display='none'; prev.src='';
+  document.getElementById('pFile').value='';
+  document.getElementById('pFeatured').checked=false;
+  document.getElementById('pHero').checked=false;
+
+  const ok=document.getElementById('pubOk');
+  ok.style.display='block';
+  setTimeout(()=>ok.style.display='none',4000);
+}
+
+function delPost(id) {
+  if(!confirm('Delete this article?')) return;
+  posts = posts.filter(p=>p.id!==id);
+  renderAll();
+}
+
+function editPost(id) {
+  const p = posts.find(x=>x.id===id);
+  if(!p) return;
+  document.getElementById('pTitle').value = p.title;
+  document.getElementById('pCat').value = p.cat;
+  document.getElementById('pAuthor').value = p.author;
+  document.getElementById('pSummary').value = p.summary;
+  document.getElementById('pBody').value = p.body.replace(/<p>/g,'').replace(/<\/p>/g,'\n').trim();
+  document.getElementById('adminPage').scrollTop = 0;
+}
+
+// ════ SEARCH ════
+function openSearch() {
+  document.getElementById('searchOv').classList.add('open');
+  setTimeout(()=>document.getElementById('searchInp').focus(),100);
+}
+function closeSearch() { document.getElementById('searchOv').classList.remove('open'); }
+function doSearch(q) {
+  const res = document.getElementById('searchRes');
+  if(!q.trim()){ res.innerHTML=''; return; }
+  const m = posts.filter(p=>
+    p.title.toLowerCase().includes(q.toLowerCase())||
+    p.summary.toLowerCase().includes(q.toLowerCase())||
+    p.cat.toLowerCase().includes(q.toLowerCase())
+  );
+  res.innerHTML = m.length
+    ? m.map(p=>`<div class="sr-item" onclick="closeSearch();openArticle(${p.id})"><div class="sr-cat">${p.cat}</div><div class="sr-title">${p.title}</div></div>`).join('')
+    : '<div style="color:var(--muted);font-size:13px;padding:12px;">No results found.</div>';
+}
+
+// ════ MISC ════
+function nlSubscribe() {
+  const v=document.getElementById('nlEmail').value;
+  if(!v.includes('@')){ alert('Please enter a valid email.'); return; }
+  document.getElementById('nlEmail').value='';
+  document.getElementById('nlOk').style.display='block';
+}
+
+function sendContact() {
+  document.getElementById('contactOk').style.display='block';
+}
+
+function share(type) {
+  const t = currentArt ? currentArt.title : 'Pak Scope';
+  const u = window.location.href;
+  if(type==='cp'){ navigator.clipboard.writeText(u); alert('Link copied!'); }
+  else if(type==='wa') window.open(`https://wa.me/?text=${encodeURIComponent(t+' '+u)}`);
+  else if(type==='tw') window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(t)}&url=${encodeURIComponent(u)}`);
+  else if(type==='fb') window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(u)}`);
+}
+
+// ════ NAV ════
+function toggleMobNav() {
+  const n=document.getElementById('mobNav');
+  const h=document.getElementById('hamBtn');
+  n.classList.toggle('open');
+  h.classList.toggle('open');
+}
+function closeMobNav() {
+  document.getElementById('mobNav').classList.remove('open');
+  document.getElementById('hamBtn').classList.remove('open');
+}
+
+// Logo tap 5x = admin (mobile secret)
+let tapCount=0, tapTimer=null;
+document.getElementById('logoBtn').addEventListener('click',()=>{
+  tapCount++;
+  clearTimeout(tapTimer);
+  if(tapCount>=5){ tapCount=0; openAdminLogin(); return; }
+  tapTimer=setTimeout(()=>tapCount=0,2000);
+});
+
+// Desktop shortcut: Ctrl+Shift+A
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey&&e.shiftKey&&e.key==='A') openAdminLogin();
+});
+
+// Close search on Escape
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){
+    closeSearch();
+    closeMobNav();
+  }
+});
+
+// ════ INIT ════
+renderAll();
+</script>
+</body>
+</html>
